@@ -1,0 +1,15 @@
+Flask>=3.0.0
+Pillow>=10.0.0
+pypdf>=3.0.0
+pdf2image>=1.16.0
+img2pdf>=0.4.4
+python-docx>=1.0.0
+python-pptx>=0.6.21
+openpyxl>=3.1.0
+xlsxwriter>=3.0.0
+reportlab>=4.0.0
+Markdown>=3.4.0
+markdownify>=0.11.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+gunicorn>=21.0.0
